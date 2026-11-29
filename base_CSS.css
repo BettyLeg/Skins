@@ -738,22 +738,6 @@ option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700
   padding: 10px !important;
   font-size: .7rem !important;
 }
-#info_open {
-  margin: 60px 0 5px;
-  border: var(--border);
-  padding: 10px;
-  background: var(--background-1);
-  border: var(--border);
-  border-radius: var(--border-radius);
-  text-shadow: var(--text-shadow);
-  color: var(--color-subtitle);
-}
-#info_open b, #info_open strong {
-  color: var(--accent);
-  text-transform: uppercase;
-  font-size: .7rem;
-}
-
 div#main-content > p:first-child {
   display: none;
 }
