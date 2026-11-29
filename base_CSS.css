@@ -396,10 +396,6 @@ p.pagination > a[href="javascript:Pagination();"], .pag-img, a.pag-img{
 html#sceditor_smilies:: -webkit-scrollbar-thumb {
     background: vvar(--accent);
 }
-.h3, h3 {
-    padding: 0;
-    margin: 0;
-}
 p{margin:0}
 a.button1, input.button1, a.button2, input.button2, button.button2, .external-module .external-more a {
     width: auto !important;
@@ -1824,14 +1820,21 @@ option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700
   font-size: .7rem !important;
 }
 #info_open {
-  margin: 60px 0 5px;
-  border: var(--border);
-  padding: 10px;
-  background: var(--background-1);
-  border: var(--border);
-  border-radius: var(--border-radius);
-  text-shadow: var(--text-shadow);
-  color: var(--color-subtitle);
+    margin: 60px 0 5px;
+    border: var(--border);
+    font-size: .65rem;
+    background: var(--background-1);
+    border: var(--border-ext);
+    border-radius: var(--border-radius);
+    text-shadow: var(--text-shadow);
+    overflow: hidden;
+}
+div#info_open .h3 {
+    margin: -10px -10px 10px -10px;
+    border-bottom: var(--border-ext);
+    padding: 10px;
+    background: var(--background-2);
+    font-weight: 400;
 }
 #info_open b, #info_open strong {
   color: var(--accent);
