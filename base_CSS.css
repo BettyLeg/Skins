@@ -10,7 +10,7 @@
 #cp-main h1.page-title {
   font-size: .9rem;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-1);
   text-shadow: var(--text-shadow);
   padding: 15px 25px;
   width: 100%;
@@ -29,7 +29,7 @@
   padding: 15px;
   border-radius: var(--border-radius);
   background: var(--background-1);
-  border-left: 10px solid var(--accent);
+  border-left: 10px solid var(--accent-1);
   text-transform: uppercase;
   font-size: .7rem !important;
   font-weight: 700;
@@ -60,7 +60,7 @@ a:hover {text-decoration: none!important;}
 div#main-content > div[style="overflow:visible"] {display: none;}
 .sceditor-container .sceditor-button {border: var(--border)!important;}
 .sceditor-button.active, .sceditor-button:active, .sceditor-button:hover {
-    background: var(--accent)!important;
+    background: var(--accent-1)!important;
     color: var(--background-1)!important;
 }
 h2 {
@@ -78,7 +78,7 @@ h2 {
     text-shadow:var(--text-shadow);
     font-size: .75rem;
     line-height: 16px;
-    color: var(--accent);
+    color: var(--accent-1);
     border: var(--border);
     text-transform:uppercase; font-weight:700;
 } 
@@ -92,7 +92,7 @@ form[name="go_page"] th.thHead {
     font-family: var(--font-text);
     text-transform: uppercase;
     font-size: .75rem;
-    color: var(--accent);
+    color: var(--accent-1);
     font-weight: 800;
     text-shadow: var(--text-shadow);
     border-bottom: var(--border);
@@ -111,7 +111,7 @@ form[name="go_page"] td.row1 {
 }
 
 form[name="go_page"] .button {
-    background: var(--accent);
+    background: var(--accent-1);
     color: #fafafa;
     font-size: .7rem;
     text-transform: uppercase;
@@ -168,7 +168,7 @@ select {
 }
 
 input[type="checkbox" i] {
-    accent-color: var(--accent);
+    accent-color: var(--accent-1);
     background-color: field;
     border: var(--border);
 }
@@ -176,13 +176,13 @@ input[type="checkbox" i] {
     color: #!important;
     font-family: var(--font-1);
 }
-a, a:visited, a:active, a:focus{color:var(--accent);}
+a, a:visited, a:active, a:focus{color:var(--accent-1);}
 #fa_toolbar{display:none;}
 div#main {overflow: visible!important;}
 .jqmWindow h1 {
     font-family: var(--font-2);
     font-weight: 900;
-    color: var(--accent);
+    color: var(--accent-1);
     border-bottom: var(--border);
     padding: 10px;
 }
@@ -251,7 +251,7 @@ fieldset dl:hover dt label {
     border-radius: 3px;
     font-size: 12px;
     font-weight: 500;
-    color: var(--accent);
+    color: var(--accent-1);
 }
  .pagination span strong, .pagination span a:link:not(.pag-img) {
     display: inline-flex;
@@ -264,7 +264,7 @@ fieldset dl:hover dt label {
     border-radius: 3px;
     font-size: 12px;
     font-weight: 500;
-    color: var(--accent);
+    color: var(--accent-1);
 }
 .pagination > span > strong {
     color: var(--color-icons);
@@ -381,7 +381,7 @@ fieldset dl {
 }
 #tabs .activetab {
     text-shadow: none;
-    background: var(--accent);
+    background: var(--accent-1);
     opacity: 1;
 }
 
@@ -394,7 +394,7 @@ p.pagination > a[href="javascript:Pagination();"], .pag-img, a.pag-img{
 }
 
 html#sceditor_smilies:: -webkit-scrollbar-thumb {
-    background: vvar(--accent);
+    background: vvar(--accent-1);
 }
 p{margin:0}
 a.button1, input.button1, a.button2, input.button2, button.button2, .external-module .external-more a {
@@ -402,7 +402,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     padding: 5px 10px !important;
     color: #fafafa;
     background-repeat: repeat-x;
-    background: var(--accent);
+    background: var(--accent-1);
     background-image: unset;
     background-position: top;
     overflow: visible;
@@ -432,7 +432,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     border: var(--border)!important;
 }
 .sceditor-button.active, .sceditor-button:active, .sceditor-button:hover {
-    background: var(--accent)!important;
+    background: var(--accent-1)!important;
     color: var(--background-1)!important;
 }
 .sceditor-container .sceditor-button {
@@ -440,7 +440,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     align-items: center;
     justify-content: center;
     text-indent: 0px;
-    color: var(--accent);
+    color: var(--accent-1);
     border: var(--border);
     margin: 0px 2px;
     border: var(--border)!important;
@@ -475,7 +475,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     transition:.5s all;
 }
 .sceditor-group > *:hover i{
-    color:var(--accent);
+    color:var(--accent-1);
     font-size:1.2rem;
 }
 /* chatbox */
@@ -504,7 +504,7 @@ text-align: center;}
   font-size: .78rem;
   border-bottom: var(--border);
   width: 100%;
-  background: var(--accent);
+  background: var(--accent-1);
   padding: 7px 15px;
   box-sizing: border-box;
   margin: 0;
@@ -517,17 +517,17 @@ text-align: center;}
 .stf-links.cjflex>a{background:var(--upgradient);border-radius:100%;display:flex;align-items:center;justify-content:center;width:34px;height:34px;color:#fff;font-size:.8rem;position:relative}
 .stf-links.cjflex{gap:10px}
 .sceditor-toolbar{padding:20px 60px!important;display:flex;flex-wrap:wrap;align-items:center;justify-content:center}
-.sceditor-container .sceditor-button>i{color:var(--accent)!important;text-shadow:var(--text-shadow);font-size:.9rem}
-.sceditor-button.active,.sceditor-button:active,.sceditor-button:hover{box-shadow:none!important;border:1px solid var(--accent)!important}
+.sceditor-container .sceditor-button>i{color:var(--accent-1)!important;text-shadow:var(--text-shadow);font-size:.9rem}
+.sceditor-button.active,.sceditor-button:active,.sceditor-button:hover{box-shadow:none!important;border:1px solid var(--accent-1)!important}
 div#sft-notislist{position:fixed;top:105px;z-index:999;right:15px}
 div#fa_menu{display:none}div#fa_right{display:grid!important;width:450px}
-.sceditor-dropdown{background:var(--background-3)!important;border:var(--border)!important;color:var(--accent)!important}
-.post-content{background:var(--background-1)!important;color:var(--accent)!important}
-div.sceditor-dropdown a,div.sceditor-dropdown a:link{color:var(--accent)!important}
-div.sceditor-dropdown a:hover,div.sceditor-dropdown a:hover:link{background:var(--accent)!important;color:var(--background-4)!important}
-div.sceditor-dropdown label{color:var(--accent);text-transform:uppercase;font-size:.7rem;font-weight:800;font-style:italic;font-family:var(--font-text)}
-div.sceditor-dropdown input:focus,div.sceditor-dropdown textarea:focus{background:var(--accent);color:var(--background-4);text-transform:uppercase;font-size:.65rem;font-weight:800;font-family:var(--font-text)}
-div.sceditor-dropdown .button:hover{background:var(--background-4);color:var(--accent)}
+.sceditor-dropdown{background:var(--background-3)!important;border:var(--border)!important;color:var(--accent-1)!important}
+.post-content{background:var(--background-1)!important;color:var(--accent-1)!important}
+div.sceditor-dropdown a,div.sceditor-dropdown a:link{color:var(--accent-1)!important}
+div.sceditor-dropdown a:hover,div.sceditor-dropdown a:hover:link{background:var(--accent-1)!important;color:var(--background-4)!important}
+div.sceditor-dropdown label{color:var(--accent-1);text-transform:uppercase;font-size:.7rem;font-weight:800;font-style:italic;font-family:var(--font-text)}
+div.sceditor-dropdown input:focus,div.sceditor-dropdown textarea:focus{background:var(--accent-1);color:var(--background-4);text-transform:uppercase;font-size:.65rem;font-weight:800;font-family:var(--font-text)}
+div.sceditor-dropdown .button:hover{background:var(--background-4);color:var(--accent-1)}
 div#fa_right {
     overflow: hidden;
     border-width: 0;
@@ -562,11 +562,11 @@ div#fa_right.notification{opacity:1;border-width:1px;height:auto}
     padding-left: 26px;
     box-sizing: border-box;
     font-size: 1.4rem;
-    color: var(--accent);
+    color: var(--accent-1);
 }
 .notis_panel avatar{overflow:hidden;display:flex;align-items:center;justify-content:center;height:100%;border-right:var(--border);padding:0 20px;background:var(--background-2);position:absolute;left:0}
 .notis_panel avatar>div,.notis_panel avatar>div img{width:70px}
-.notis_panel avatar>div{height:70px;border:4px solid var(--accent);border-radius:100%;overflow:hidden}
+.notis_panel avatar>div{height:70px;border:4px solid var(--accent-1);border-radius:100%;overflow:hidden}
 .notis_panel>a {
     text-transform: uppercase;
     font-size: .94rem;
@@ -584,7 +584,7 @@ div#fa_right.notification{opacity:1;border-width:1px;height:auto}
     text-transform: uppercase;
     font-weight: 700;
     font-size: .65rem;
-    background: var(--accent);
+    background: var(--accent-1);
     text-shadow: none;
     color: #fafafa;
     text-align: center;
@@ -654,11 +654,11 @@ ul#notif_list .delete {
     border-left: var(--border);
     width: 50px;
 }
-::-webkit-scrollbar-thumb{background:var(--accent)!important}
+::-webkit-scrollbar-thumb{background:var(--accent-1)!important}
 .cjflex{display:flex;align-items:center;justify-content:center}
 .cjgrid{display:grid;gap:5px}
 textarea.inputbox{color:var(--color-text);padding:15px}
-option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700;font-family:var(--font-text)}
+option{border:var(--border);font-size:.76rem;color:var(--accent-1);font-weight:700;font-family:var(--font-text)}
 .inputbox {
     border: var(--border) !important;
     background: var(--background-2);
@@ -674,7 +674,7 @@ option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700
   gap: 2px;
 }
 .cajon-respuesta .h3 {
-    color: var(--accent);
+    color: var(--accent-1);
     background: var(--background-1);
     border: var(--border);
     border-radius: var(--border-radius);
@@ -717,7 +717,7 @@ option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700
   align-items: center;
   border-right: var(--border);
   background: var(--background-2);
-  color: var(--accent);
+  color: var(--accent-1);
   width: 55px;
   height: 100%;
 }
@@ -761,7 +761,7 @@ fieldset.fields1.left.fld_connexion {
 }
 fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
   background: var(--background-1);
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-size: .8rem;
   font-weight: 800;
@@ -789,7 +789,7 @@ fieldset.fields1.left.fld_connexion > dl > dt {
   text-transform: uppercase;
   justify-content: center !important;
   width: 100%;
-  background: var(--accent);
+  background: var(--accent-1);
 }
 fieldset.fields1.left.fld_connexion > dl > dt > label {
   font-weight: 700;
@@ -836,7 +836,7 @@ form[name="form_login"] {
   margin-bottom: 0;
 }
 .show_hide_pwd {
-  background: var(--accent);
+  background: var(--accent-1);
   filter: none;
   padding: 6.2px;
   border-radius: var(--border-radius);
@@ -867,7 +867,7 @@ fieldset.fields1.left.fld_connexion {
 }
 fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
   background: var(--background-2);
-  color: var(--accent) !important;
+  color: var(--accent-1) !important;
   text-transform: uppercase;
   font-size: .8rem;
   font-weight: 800;
@@ -896,7 +896,7 @@ fieldset.fields1.left.fld_connexion > dl > dt {
   text-transform: uppercase;
   justify-content: center !important;
   width: 100%;
-  background: var(--accent);
+  background: var(--accent-1);
 }
 fieldset.fields1.left.fld_connexion > dl > dt > label {
   font-weight: 700;
@@ -939,7 +939,7 @@ form[name="form_login"] {
   margin-bottom: 0;
 }
 .show_hide_pwd {
-  background: var(--accent);
+  background: var(--accent-1);
   filter: none;
   padding: 6.2px;
   border-radius: var(--border-radius);
@@ -1003,7 +1003,7 @@ div[align=\"center\"] > div > * {
   background: var(--background-1);
   font-size: .7rem;
   font-weight: 800;
-  color: var(--accent) !important;
+  color: var(--accent-1) !important;
   text-shadow: var(--text-shadow);
   border-bottom: var(--border);
   font-family: var(--font-text);
@@ -1086,7 +1086,7 @@ fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
   text-align: center;
 }
 fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child a {
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-weight: 800;
   font-size: .68rem;
@@ -1116,7 +1116,7 @@ form[action="/login"] .h3:before {
   font-size: .8rem;
   font-family: var(--font-text);
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-1);
   text-shadow: var(--text-shadow);
   margin: -20px -20px 20px -20px;
   text-transform: uppercase;
@@ -1138,12 +1138,12 @@ form[action="/login"] .h3:before {
   padding-left: 85px;
 }
 #frmAgreement strong {
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-size: .7rem;
 }
 #frmAgreement u {
-  border-bottom: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent-1);
   text-decoration: none;
   text-transform: uppercase;
   font-weight: 800;
@@ -1166,7 +1166,7 @@ form[action="/login"] .h3:before {
 }
 #frmAgreement .panel > div > div p label {
   margin-left: 10px;
-  background: var(--accent);
+  background: var(--accent-1);
   color: #fafafa;
   padding: 4px 12px;
   border: var(--border);
@@ -1200,7 +1200,7 @@ form[action="/login"] .h3:before {
   top:0;
   border-right: var(--border);
   width: 65px;
-  color: var(--accent);
+  color: var(--accent-1);
   text-shadow: var(--text-shadow);
   background:var(--background-2);
 }
@@ -1211,13 +1211,13 @@ form[action="/login"] .h3:before {
   background: var(--background-2) !important;
   border: var(--border);
   border-radius: var(--border-radius);
-  color: var(--accent) !important;
+  color: var(--accent-1) !important;
   text-shadow: var(--text-shadow);
   font-family: var(--font-real);
   letter-spacing: .5px;
   font-size: .75rem;
   padding: 10px;
-  border-bottom: 3px solid var(--accent);
+  border-bottom: 3px solid var(--accent-1);
   line-height: 100%;
 }
 table.table1 tbody tr td {
@@ -1264,7 +1264,7 @@ form[action="/search?search_id=watchsearch"] .right-box {
 #cp-main h1.page-title {
   font-size: .9rem;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-1);
   text-shadow: var(--text-shadow);
   padding: 15px 25px;
   width: 100%;
@@ -1283,7 +1283,7 @@ form[action="/search?search_id=watchsearch"] .right-box {
   padding: 15px;
   border-radius: var(--border-radius);
   background: var(--background-1);
-  border-left: 10px solid var(--accent);
+  border-left: 10px solid var(--accent-1);
   text-transform: uppercase;
   font-size: .7rem !important;
   font-weight: 700;
@@ -1314,7 +1314,7 @@ a:hover {text-decoration: none!important;}
 div#main-content > div[style="overflow:visible"] {display: none;}
 .sceditor-container .sceditor-button {border: var(--border)!important;}
 .sceditor-button.active, .sceditor-button:active, .sceditor-button:hover {
-    background: var(--accent)!important;
+    background: var(--accent-1)!important;
     color: var(--background-1)!important;
 }
 h2 {
@@ -1367,7 +1367,7 @@ h2 {
 }
 
 input[type="checkbox" i] {
-    accent-color: var(--accent);
+    accent-color: var(--accent-1);
     background-color: field;
     border: var(--border);
 }
@@ -1375,8 +1375,8 @@ input[type="checkbox" i] {
     color: #!important;
     font-family: var(--font-1);
 }
-a, a:visited, a:active, a:focus{color:var(--accent);}
-::selection{background:var(--accent); color:#fafafa; text-shadow: none !important}
+a, a:visited, a:active, a:focus{color:var(--accent-1);}
+::selection{background:var(--accent-1); color:#fafafa; text-shadow: none !important}
 #fa_toolbar{display:none;}
 div#main {overflow: visible!important;}
 ::-webkit-scrollbar {
@@ -1388,7 +1388,7 @@ div#main {overflow: visible!important;}
 .jqmWindow h1 {
     font-family: var(--font-2);
     font-weight: 900;
-    color: var(--accent);
+    color: var(--accent-1);
     border-bottom: var(--border);
     padding: 10px;
 }
@@ -1456,7 +1456,7 @@ fieldset dl:hover dt label {
     border-radius: 3px;
     font-size: 12px;
     font-weight: 500;
-    color: var(--accent);
+    color: var(--accent-1);
 }
  .pagination span strong, .pagination span a:link:not(.pag-img) {
     display: inline-flex;
@@ -1469,7 +1469,7 @@ fieldset dl:hover dt label {
     border-radius: 3px;
     font-size: 12px;
     font-weight: 500;
-    color: var(--accent);
+    color: var(--accent-1);
 }
 .pagination > span > strong {
     color: var(--color-icons);
@@ -1586,7 +1586,7 @@ fieldset dl {
 }
 #tabs .activetab {
     text-shadow: none;
-    background: var(--accent);
+    background: var(--accent-1);
     opacity: 1;
 }
 p.pagination > a[href="javascript:Pagination();"], .pag-img, a.pag-img{
@@ -1604,7 +1604,7 @@ html#sceditor_smilies ::-webkit-scrollbar {
 }
 
 html#sceditor_smilies:: -webkit-scrollbar-thumb {
-    background: vvar(--accent);
+    background: vvar(--accent-1);
 }
 .h3, h3 {
     padding: 0;
@@ -1616,7 +1616,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     padding: 5px 10px !important;
     color: #fafafa;
     background-repeat: repeat-x;
-    background: var(--accent);
+    background: var(--accent-1);
     background-image: unset;
     background-position: top;
     overflow: visible;
@@ -1646,7 +1646,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     border: var(--border)!important;
 }
 .sceditor-button.active, .sceditor-button:active, .sceditor-button:hover {
-    background: var(--accent)!important;
+    background: var(--accent-1)!important;
     color: var(--background-1)!important;
 }
 .sceditor-container .sceditor-button {
@@ -1654,7 +1654,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     align-items: center;
     justify-content: center;
     text-indent: 0px;
-    color: var(--accent);
+    color: var(--accent-1);
     border: var(--border);
     margin: 0px 2px;
     border: var(--border)!important;
@@ -1689,7 +1689,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     transition:.5s all;
 }
 .sceditor-group > *:hover i{
-    color:var(--accent);
+    color:var(--accent-1);
     font-size:1.2rem;
 }
 
@@ -1712,7 +1712,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
   font-size: .78rem;
   border-bottom: var(--border);
   width: 100%;
-  background: var(--accent);
+  background: var(--accent-1);
   padding: 7px 15px;
   box-sizing: border-box;
   margin: 0;
@@ -1725,20 +1725,20 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
 .stf-links.cjflex>a{background:var(--upgradient);border-radius:100%;display:flex;align-items:center;justify-content:center;width:34px;height:34px;color:#fff;font-size:.8rem;position:relative}
 .stf-links.cjflex{gap:10px}
 .sceditor-toolbar{padding:20px 60px!important;display:flex;flex-wrap:wrap;align-items:center;justify-content:center}
-.sceditor-container .sceditor-button>i{color:var(--accent)!important;text-shadow:var(--text-shadow);font-size:.9rem}
-.sceditor-button.active,.sceditor-button:active,.sceditor-button:hover{box-shadow:none!important;border:1px solid var(--accent)!important}
+.sceditor-container .sceditor-button>i{color:var(--accent-1)!important;text-shadow:var(--text-shadow);font-size:.9rem}
+.sceditor-button.active,.sceditor-button:active,.sceditor-button:hover{box-shadow:none!important;border:1px solid var(--accent-1)!important}
 div#sft-notislist{position:fixed;top:105px;z-index:999;right:15px}
 div#fa_menu{display:none}div#fa_right{display:grid!important;width:450px}
-.sceditor-dropdown{background:var(--background-3)!important;border:var(--border)!important;color:var(--accent)!important}
-.post-content{background:var(--background-1)!important;color:var(--accent)!important}
-div.sceditor-dropdown a,div.sceditor-dropdown a:link{color:var(--accent)!important}
-div.sceditor-dropdown a:hover,div.sceditor-dropdown a:hover:link{background:var(--accent)!important;color:var(--background-4)!important}
-div.sceditor-dropdown label{color:var(--accent);text-transform:uppercase;font-size:.7rem;font-weight:800;font-style:italic;font-family:var(--font-text)}
-div.sceditor-dropdown input:focus,div.sceditor-dropdown textarea:focus{background:var(--accent);color:var(--background-4);text-transform:uppercase;font-size:.65rem;font-weight:800;font-family:var(--font-text)}
-div.sceditor-dropdown .button:hover{background:var(--background-4);color:var(--accent)}
+.sceditor-dropdown{background:var(--background-3)!important;border:var(--border)!important;color:var(--accent-1)!important}
+.post-content{background:var(--background-1)!important;color:var(--accent-1)!important}
+div.sceditor-dropdown a,div.sceditor-dropdown a:link{color:var(--accent-1)!important}
+div.sceditor-dropdown a:hover,div.sceditor-dropdown a:hover:link{background:var(--accent-1)!important;color:var(--background-4)!important}
+div.sceditor-dropdown label{color:var(--accent-1);text-transform:uppercase;font-size:.7rem;font-weight:800;font-style:italic;font-family:var(--font-text)}
+div.sceditor-dropdown input:focus,div.sceditor-dropdown textarea:focus{background:var(--accent-1);color:var(--background-4);text-transform:uppercase;font-size:.65rem;font-weight:800;font-family:var(--font-text)}
+div.sceditor-dropdown .button:hover{background:var(--background-4);color:var(--accent-1)}
 div#fa_right.notification{opacity:1;border-width:1px;height:auto}
 li.see_all>a {
-    background: var(--accent);
+    background: var(--accent-1);
     color: #fff;
     display: flex !important;
     align-items: center;
@@ -1752,7 +1752,7 @@ li.see_all>a {
 
 .cjflex{display:flex;align-items:center;justify-content:center}
 .cjgrid{display:grid;gap:5px}
-option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700;font-family:var(--font-text)}
+option{border:var(--border);font-size:.76rem;color:var(--accent-1);font-weight:700;font-family:var(--font-text)}
 
 .cajon-respuesta {
   margin-top: 30px;
@@ -1802,7 +1802,7 @@ option{border:var(--border);font-size:.76rem;color:var(--accent);font-weight:700
   align-items: center;
   border-right: var(--border);
   background: var(--background-2);
-  color: var(--accent);
+  color: var(--accent-1);
   width: 55px;
   height: 100%;
 }
@@ -1837,7 +1837,7 @@ div#info_open .h3 {
     font-weight: 400;
 }
 #info_open b, #info_open strong {
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-size: .7rem;
 }
@@ -1869,7 +1869,7 @@ fieldset.fields1.left.fld_connexion {
 }
 fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
   background: var(--background-1);
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-size: .8rem;
   font-weight: 800;
@@ -1897,7 +1897,7 @@ fieldset.fields1.left.fld_connexion > dl > dt {
   text-transform: uppercase;
   justify-content: center !important;
   width: 100%;
-  background: var(--accent);
+  background: var(--accent-1);
 }
 fieldset.fields1.left.fld_connexion > dl > dt > label {
   font-weight: 700;
@@ -1944,7 +1944,7 @@ form[name="form_login"] {
   margin-bottom: 0;
 }
 .show_hide_pwd {
-  background: var(--accent);
+  background: var(--accent-1);
   filter: none;
   padding: 6.2px;
   border-radius: var(--border-radius);
@@ -1975,7 +1975,7 @@ fieldset.fields1.left.fld_connexion {
 }
 fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
   background: var(--background-2);
-  color: var(--accent) !important;
+  color: var(--accent-1) !important;
   text-transform: uppercase;
   font-size: .8rem;
   font-weight: 800;
@@ -2004,7 +2004,7 @@ fieldset.fields1.left.fld_connexion > dl > dt {
   text-transform: uppercase;
   justify-content: center !important;
   width: 100%;
-  background: var(--accent);
+  background: var(--accent-1);
 }
 fieldset.fields1.left.fld_connexion > dl > dt > label {
   font-weight: 700;
@@ -2047,7 +2047,7 @@ form[name="form_login"] {
   margin-bottom: 0;
 }
 .show_hide_pwd {
-  background: var(--accent);
+  background: var(--accent-1);
   filter: none;
   padding: 6.2px;
   border-radius: var(--border-radius);
@@ -2111,7 +2111,7 @@ div[align=\"center\"] > div > * {
   background: var(--background-1);
   font-size: .7rem;
   font-weight: 800;
-  color: var(--accent) !important;
+  color: var(--accent-1) !important;
   text-shadow: var(--text-shadow);
   border-bottom: var(--border);
   font-family: var(--font-text);
@@ -2186,7 +2186,7 @@ fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
   text-align: center;
 }
 fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child a {
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-weight: 800;
   font-size: .68rem;
@@ -2216,7 +2216,7 @@ form[action="/login"] .h3:before {
   font-size: .8rem;
   font-family: var(--font-text);
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-1);
   text-shadow: var(--text-shadow);
   margin: -20px -20px 20px -20px;
   text-transform: uppercase;
@@ -2238,12 +2238,12 @@ form[action="/login"] .h3:before {
   padding-left: 85px;
 }
 #frmAgreement strong {
-  color: var(--accent);
+  color: var(--accent-1);
   text-transform: uppercase;
   font-size: .7rem;
 }
 #frmAgreement u {
-  border-bottom: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent-1);
   text-decoration: none;
   text-transform: uppercase;
   font-weight: 800;
@@ -2266,7 +2266,7 @@ form[action="/login"] .h3:before {
 }
 #frmAgreement .panel > div > div p label {
   margin-left: 10px;
-  background: var(--accent);
+  background: var(--accent-1);
   color: #fafafa;
   padding: 4px 12px;
   border: var(--border);
@@ -2300,7 +2300,7 @@ form[action="/login"] .h3:before {
   top:0;
   border-right: var(--border);
   width: 65px;
-  color: var(--accent);
+  color: var(--accent-1);
   text-shadow: var(--text-shadow);
   background:var(--background-2);
 }
@@ -2311,13 +2311,13 @@ form[action="/login"] .h3:before {
   background: var(--background-2) !important;
   border: var(--border);
   border-radius: var(--border-radius);
-  color: var(--accent) !important;
+  color: var(--accent-1) !important;
   text-shadow: var(--text-shadow);
   font-family: var(--font-real);
   letter-spacing: .5px;
   font-size: .75rem;
   padding: 10px;
-  border-bottom: 3px solid var(--accent);
+  border-bottom: 3px solid var(--accent-1);
   line-height: 100%;
 }
 table.table1 tbody tr td {
@@ -2401,14 +2401,14 @@ div#postingbox > .h3 {
   padding: 10px 20px;
   font-size: .8rem;
   text-align: center;
-  color: var(--accent);
+  color: var(--accent-1);
   height: 50px;
   display: flex;
   align-items: center;
   justify-content: flex-end;
 }
 div#postingbox > .h3 span {
-  background: var(--accent);
+  background: var(--accent-1);
   text-shadow: none;
   color: #fafafa;
   padding: 10px 15px;
@@ -2505,7 +2505,7 @@ div#smiley-box > .cjgrid > span {
 div#smiley-box > .cjgrid > span {
   flex-grow: 1;
   height: 25px;
-  border-bottom: 3px solid var(--accent);
+  border-bottom: 3px solid var(--accent-1);
 }
 div#smiley-box #smileyContainer {
   height: 115px;
@@ -2546,7 +2546,7 @@ dd.nmgus select {
 }
 
 #postingbox dt {
-  background: var(--accent);
+  background: var(--accent-1);
 }
 #postingbox label {
   color: #fafafa;
@@ -2632,7 +2632,7 @@ ul#privmsgs-menu > div.cjgrid {
     border-right: var(--border);
 }
 #privmsgs-menu > .crsubtitle a {
-  background: var(--accent);
+  background: var(--accent-1);
   color: #fafafa;
   padding: 5px 10px;
   border: var(--border);
@@ -2648,12 +2648,12 @@ ul#privmsgs-menu > div.cjgrid {
     letter-spacing: .5px;
     font-family: var(--font-real);
     background: var(--background-1);
-    color: var(--accent);
+    color: var(--accent-1);
     text-shadow: var(--text-shadow);
     font-weight: 700;
 }
 .h3.ec-h3 {
-  background: var(--accent);
+  background: var(--accent-1);
   padding: 20px 20px 45px;
   margin-bottom: -25px;
   border-radius: var(--border-radius);
@@ -2665,7 +2665,7 @@ ul#privmsgs-menu > div.cjgrid {
     border: 0;
 }
 .poster-count {
-    background: var(--accent);
+    background: var(--accent-1);
     padding: 0;
     line-height: 100% !important;
     display: flex;
@@ -2719,7 +2719,7 @@ ul#privmsgs-menu > div.cjgrid {
 }
 #monomer-ecb.activo {
   background: var(--background-1);
-  color: var(--accent);
+  color: var(--accent-1);
 }
 #monomer-ecb {
   transition: .3s ease-in;
@@ -2728,7 +2728,7 @@ ul#privmsgs-menu > div.cjgrid {
 .ectema-first {
     background: var(--background-2);
     margin: -30px 0 0px;
-    color: var(--accent);
+    color: var(--accent-1);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -2760,7 +2760,7 @@ ul#privmsgs-menu > div.cjgrid {
     font-family: uicons-solid-straight!important;
     font-size:.6rem;
     padding-right: 5px;
-    color: var(--accent);
+    color: var(--accent-1);
     text-shadow: var(--text-shadow);
 }
 .ecfor-texto ul, .ecfor-texto ol{
@@ -2770,7 +2770,7 @@ ul#privmsgs-menu > div.cjgrid {
     padding:0 15px;
 }
 ::marker{
-    color: var(--accent);
+    color: var(--accent-1);
     font-weight:900;
     text-shadow: var(--text-shadow);
 }
@@ -2779,7 +2779,7 @@ blockquote div {
 }
 blockquote cite {
     border-bottom: var(--border);
-    background: var(--accent);
+    background: var(--accent-1);
     padding: 10px 20px;
     text-transform: uppercase;
     color: #fafafa;
@@ -2819,7 +2819,7 @@ dl.codebox dt {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--accent);
+    background: var(--accent-1);
 }
 blockquote {
     border: var(--border);
@@ -2882,7 +2882,7 @@ div#cj-conectarse form .button1 {
     text-transform: uppercase;
     background: var(--background-1);
     padding: 20px;
-    color: var(--accent);
+    color: var(--accent-1);
     text-shadow: var(--text-shadow);
     font-weight: 800;
 }
@@ -2918,12 +2918,12 @@ div#cj-conectarse form .button1 {
     background: var(--background-1);
     border-radius: var(--border-radius);
     border: var(--border);
-    color: var(--accent);
+    color: var(--accent-1);
     font-size: .98rem;
     text-shadow: var(--text-shadow);
 }
 .ec-gination {
-    background: var(--accent);
+    background: var(--accent-1);
     padding: 10px;
     margin: -10px -20px;
     border-radius: var(--border-radius) var(--border-radius) 0 0;
